@@ -38,7 +38,7 @@ python practice_bot.py --test
 
 ## Другие кейсы
 
-- [Кейс 1. Профиль Университета «Синергия» и факторы внешней среды](https://github.com/carono/practice-01-university)
-- [Кейс 2. Организационная структура и цифровые сервисы университета](https://github.com/carono/practice-02-structure)
-- [Кейс 4. Воспроизводимая оценка ответов чат-бота и времени обработки запросов](https://github.com/carono/practice-04-evaluation)
-- [Кейс 5. Проверка улучшений для распознавания вопросов на русском языке](https://github.com/carono/practice-05-improvements)
+- [Кейс 1. Профиль Университета «Синергия» и факторы внешней среды](https://github.com/carono/synergy-practice-01-university)
+- [Кейс 2. Организационная структура и цифровые сервисы университета](https://github.com/carono/synergy-practice-02-structure)
+- [Кейс 4. Воспроизводимая оценка ответов чат-бота и времени обработки запросов](https://github.com/carono/synergy-practice-04-evaluation)
+- [Кейс 5. Проверка улучшений для распознавания вопросов на русском языке](https://github.com/carono/synergy-practice-05-improvements)
